@@ -7,7 +7,7 @@ def testApp(){
 }
 
 def deployApp(){
-    echo "Building the application..."
+    echo "Deploying the application..."
     echo "Deploying version ${params.VERSION}"
 }
 
