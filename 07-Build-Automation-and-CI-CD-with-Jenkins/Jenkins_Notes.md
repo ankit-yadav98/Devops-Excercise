@@ -455,6 +455,19 @@ stage("deploy") {
 
 When the build is executed and reaches the deploy stage, it is paused and waits for user input. To provide the input, hover over the paused stage's area in the stages view and enter the required values.
 
+If we want to get the input from the user and save it in some variable. For that to achieve, we have to define the input inside the script. However, the syntax is slightly different from the above shared syntax.
+
+```groovy
+stage("deploy"){
+    steps{
+        script{
+            env.ENV = input message: "Select the environment to deploy to", ok: "Done", parameters: [choice(name: 'ENV', choices: ['dev', 'stage', 'prod'], description: '...')]
+            gv.deployApp()
+            echo "Deploying to ${ENV}" 
+           }
+        }
+}
+```
  
 *****
 
