@@ -9,7 +9,8 @@ pipeline {
         stage("init"){
             steps{
                 script{
-                    gv = load "script.groovy"
+					sh 'pwd && ls -la'
+                    gv = load "07-Build-Automation-and-CI-CD-with-Jenkins/CI-Pipeline-java-maven-app/script.groovy"
 				}
 			}
 		}
