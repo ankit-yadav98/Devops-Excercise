@@ -14,7 +14,7 @@ CI Pipeline for a Java Maven application to build and push to the repository.
  - Make Docker available on Jenkins server
  - Create Jenkins credentials for a git repository
  - Create different Jenkins Job types (Freestyle, Pipeline, Multibranch pipeline) for the Java Maven project with Jenkinsfile to:
-     - Connect to the aplpication's git repository
+     - Connect to the application's git repository
      - Build Jar
      - Build Docker image
      - Push to private DockerHub repository
