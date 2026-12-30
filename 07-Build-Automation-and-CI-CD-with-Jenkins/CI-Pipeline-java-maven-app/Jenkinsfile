@@ -8,9 +8,10 @@ pipeline {
             steps {
                 script{
                     echo "Building application..."
-                    sh 'mvn -version'
-                    sh 'cd 07-Build-Automation-and-CI-CD-with-Jenkins/CI-Pipeline-java-maven-app'
-                    sh 'mvn package'
+                    dir(07-Build-Automation-and-CI-CD-with-Jenkins/CI-Pipeline-java-maven-app){
+                        sh 'mvn -version'
+                        sh 'mvn package'
+                    }
                 }
             }
         }
